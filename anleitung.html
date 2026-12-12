@@ -593,6 +593,9 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       <tr><td>Buff</td><td>der Buff fehlt oder bald ausläuft (gelb, mit Restzeit)</td><td>Dämonenrüstung, Seelenverbindung, Seelenstein-Auferstehung, Satt, Gut erholt</td></tr>
       <tr><td>Zauber</td><td>die Abklingzeit vorbei ist (grün)</td><td>Seelenstein, Schutzzauber mit langer Abklingzeit</td></tr>
       <tr><td>Gegenstand</td><td>er weder in den Taschen noch angelegt ist (rot)</td><td>Gesundheitsstein</td></tr>
+      <tr><td>Begleiter</td><td>kein Begleiter draußen ist. Klick öffnet ein Menü mit allen Beschwörungen, die du kennst (rot)</td><td>Hexer: Dämon (Wichtel, Leerwandler, Sukkubus …), Jäger: Tier rufen</td></tr>
+      <tr><td>Tierlaune</td><td>dein Tier nicht mehr glücklich ist (gelb = zufrieden, rot = unglücklich). Klick: Tier füttern, dann Futter anklicken</td><td>Jäger</td></tr>
+      <tr><td>Munition</td><td>Pfeile oder Kugeln knapp werden (Zahl im Symbol) oder fehlen</td><td>Jäger: Warnung unter 200 Stück</td></tr>
       <tr><td>Waffe HH / NH</td><td>Haupt- bzw. Nebenhand keine Verzauberung hat (rot) oder sie bald ausläuft (gelb)</td><td>Zauberstein, Gifte, Öle, Wetzsteine</td></tr>
     </tbody>
   </table></div>
@@ -612,6 +615,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       <tr><td>Begl.</td><td>Nur prüfen, wenn ein Begleiter draußen ist (Seelenverbindung).</td></tr>
     </tbody>
   </table></div>
+  <p><strong>Vorlagen für Jäger:</strong> Begleiter (Tier rufen / wiederbeleben als Menü), Tierlaune, ein beliebiger Aspekt (Klick wirkt Aspekt des Falken), Aura des Volltreffers (nur wenn gelernt) und Munition. <strong>Für Hexer:</strong> Dämon als Auswahl-Menü, Dämonenrüstung, Seelenverbindung, Seelenstein-Auferstehung, Zauberstein, Gesundheitsstein. Für alle: Satt und Gut erholt.</p>
   <h3>Zwei Schritte mit einem Knopf</h3>
   <p>Beispiel Zauberstein (Art <span class="ui">Waffe HH</span>, Klick <code>Zauberstein;Zauberstein herstellen</code>, Warnen 2): Zwei Minuten vor Ablauf erscheint das Symbol. Der erste Klick stellt den Zauberstein her. Danach schaltet der Knopf von selbst um, und der zweite Klick legt den Stein direkt auf die Waffe. Genauso bei der Seelenstein-Auferstehung mit <code>Seelenstein;Seelenstein herstellen</code>: erst herstellen, dann direkt auf dich benutzen. Fährst du mit der Maus über ein Symbol, steht im Tooltip der nächste Schritt.</p>
   <div class="box warn"><strong>Blizzard-Regeln</strong><p>Jeder Schritt braucht deinen Klick. Im Kampf kann der Knopf nicht umschalten, das passiert erst danach. Fragt das Spiel beim Ersetzen einer Verzauberung nach, bestätigst du selbst.</p></div>
