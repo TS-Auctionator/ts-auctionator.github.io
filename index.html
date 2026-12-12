@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TS Auctionator: Add-on für WoW Forever</title>
-  <meta name="description" content="TS Auctionator hält deine Auktionen oben, kauft Material ein und zeigt, welche Rezepte sich lohnen. Kostenlos für WoW Forever.">
+  <title>TS-WoW: All-in-One-Add-on für WoW Forever</title>
+  <meta name="description" content="TS-WoW ist das All-in-One-Add-on für WoW Forever: Auktionator hält deine Auktionen oben, Cooldowns zeigt fehlende Buffs und bereite Zauber. Kostenlos.">
   <link rel="icon" href="img/favicon.png">
   <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="container nav">
-    <a class="brand" href="./"><img src="img/logo-96.png" alt="" width="56" height="29"><span><b>TS</b> Auctionator</span></a>
+    <a class="brand" href="./"><img src="img/logo-96.png" alt="" width="56" height="29"><span><b>TS</b>-WoW</span></a>
     <nav aria-label="Hauptmenü">
       <ul>
         <li><a href="#funktionen">Funktionen</a></li>
@@ -24,25 +24,55 @@
   <main>
     <div class="container hero">
       <div>
-        <img class="hero-logo" src="img/logo.png" alt="TS Auctionator Logo" width="700" height="358">
-        <h1>Deine Auktionen bleiben oben.</h1>
-        <p class="lead">Unterbieten, einkaufen und rechnen, mit einem Klick pro Schritt.</p>
+        <img class="hero-logo" src="img/logo.png" alt="TS-WoW Logo" width="700" height="358">
+        <h1>Ein Add-on. Alles drin.</h1>
+        <p class="lead">TS-WoW bündelt Module für WoW Forever: den <b>Auktionator</b> für Handel und Handwerk und <b>Cooldowns</b> für deine Buffs. Jedes Modul lässt sich einzeln an- und ausschalten.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/TS-Auctionator/ts-auctionator.github.io/releases/latest/download/TSAuctionator.zip">Herunterladen</a>
-          <a class="btn btn-ghost" href="TS-Auctionator-Update.bat" download>Updater herunterladen</a>
+          <a class="btn btn-primary" href="https://github.com/TS-Auctionator/ts-auctionator.github.io/releases/latest/download/TSWoW.zip">Herunterladen</a>
+          <a class="btn btn-ghost" href="TS-WoW-Update.bat" download>Updater herunterladen</a>
           <a class="btn btn-ghost" href="anleitung.html">Zur Anleitung</a>
         </div>
-        <p class="fineprint">Kostenlos, für WoW Forever. Schon installiert? Der Updater holt per Doppelklick die neueste Version. <a href="neuigkeiten.html">Was ist neu?</a></p>
+        <p class="fineprint">Kostenlos, für WoW Forever. Hattest du TS Auctionator? Der Updater stellt per Doppelklick auf TS-WoW um, deine Daten bleiben. <a href="neuigkeiten.html">Was ist neu?</a></p>
       </div>
       <figure class="frame">
-        <img src="img/hauptfenster.webp" alt="Das Hauptfenster von TS Auctionator mit drei überwachten Items" width="537" height="575">
+        <img src="img/hauptfenster.webp" alt="Das Auktionator-Fenster von TS-WoW mit drei überwachten Items" width="537" height="575">
       </figure>
     </div>
 
     <section id="funktionen">
+      <div class="container">
+        <h2>Die Module</h2>
+        <div class="more">
+          <div><h3>Auktionator</h3><p>Hält deine Ware oben im AH, holt die Post ab, rechnet Rezepte durch und kauft Material ein. Aktiv am AH oder passiv über Stunden.</p></div>
+          <div><h3>Cooldowns</h3><p>Zeigt ein Symbol, sobald ein Buff fehlt oder ausläuft, ein Zauber wieder bereit ist oder ein Gegenstand fehlt. Sonst bleibt der Bildschirm frei.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
       <div class="container split">
         <div>
-          <h2>Preise, die sich selbst prüfen</h2>
+          <h2>Cooldowns: nie wieder ohne Buff</h2>
+          <p>Du wählst selbst, was überwacht wird. Ein Symbol erscheint nur, wenn du etwas tun musst.</p>
+          <ul>
+            <li>Buffs wie Dämonenrüstung, Seelenverbindung, Satt oder Gut erholt</li>
+            <li>Waffen-Verzauberungen wie der Zauberstein</li>
+            <li>Zauber, sobald ihre Abklingzeit vorbei ist</li>
+            <li>Ein Knopf für zwei Schritte: erst herstellen, dann direkt benutzen</li>
+          </ul>
+        </div>
+        <div class="more" style="grid-template-columns:1fr">
+          <div><h3>Rot</h3><p>Fehlt: Buff weg oder Gegenstand nicht in der Tasche.</p></div>
+          <div><h3>Gelb</h3><p>Läuft bald aus, mit Restzeit auf dem Symbol.</p></div>
+          <div><h3>Grün</h3><p>Zauber ist wieder bereit.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container split">
+        <div>
+          <h2>Auktionator: Preise, die sich selbst prüfen</h2>
           <p>Du legst fest, was ein Item mindestens bringen muss. Den Rest erledigt das Add-on bei jedem Scan.</p>
           <ul>
             <li>Mindestpreis fest oder aus den Materialkosten plus Marge</li>
@@ -76,7 +106,7 @@
 
     <section>
       <div class="container">
-        <h2>Und dazu</h2>
+        <h2>Und im Auktionator dazu</h2>
         <div class="more">
           <div><h3>Einkaufsliste</h3><p>Rechnet aus, was dir für deine Rezepte fehlt, und kauft es Schritt für Schritt im AH.</p></div>
           <div><h3>Post abholen</h3><p>Gold und zurückgekommene Items mit einem Klick, samt Liste, was noch unterwegs ist.</p></div>
@@ -93,15 +123,15 @@
         <h2>In drei Schritten im Spiel</h2>
         <ol class="steps">
           <li><strong>ZIP herunterladen</strong> über den Knopf oben.</li>
-          <li><strong>Entpacken</strong> und den Ordner <code>TSAuctionator</code> nach <code>World of Warcraft\_forever_\Interface\AddOns</code> kopieren.</li>
+          <li><strong>Entpacken</strong> und den Ordner <code>TSWoW</code> nach <code>World of Warcraft\_forever_\Interface\AddOns</code> kopieren.</li>
           <li><strong>Spiel neu starten</strong> und im Charakterbildschirm unter „AddOns“ prüfen, dass es aktiv ist.</li>
         </ol>
         <div class="update-box">
           <div>
             <h3>Später aktualisieren</h3>
-            <p>Lade einmal den Updater und leg ihn z. B. auf den Desktop. Ein Doppelklick holt jederzeit die neueste Version und ersetzt den Add-on-Ordner. Deine Einstellungen bleiben erhalten.</p>
+            <p>Lade einmal den Updater und leg ihn z. B. auf den Desktop. Ein Doppelklick holt jederzeit die neueste Version und ersetzt den Add-on-Ordner. Deine Einstellungen bleiben erhalten. Ein altes TS Auctionator stellt er dabei automatisch auf TS-WoW um.</p>
           </div>
-          <a class="btn btn-ghost" href="TS-Auctionator-Update.bat" download>Updater herunterladen</a>
+          <a class="btn btn-ghost" href="TS-WoW-Update.bat" download>Updater herunterladen</a>
         </div>
       </div>
     </section>
@@ -109,14 +139,14 @@
     <section>
       <div class="container rule-note">
         <h2>Nach Blizzards Regeln</h2>
-        <p>Jede Aktion im Auktionshaus braucht deinen Klick: einstellen, abbrechen, kaufen. TS Auctionator sagt dir, was als Nächstes dran ist, und legt den Knopf bereit. Gedrückt wird er von dir.</p>
+        <p>Jede Aktion im Auktionshaus braucht deinen Klick: einstellen, abbrechen, kaufen. Der Auktionator sagt dir, was als Nächstes dran ist, und legt den Knopf bereit. Gedrückt wird er von dir.</p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <span>TS Auctionator ist ein Fan-Projekt und nicht mit Blizzard Entertainment verbunden.</span>
+      <span>TS-WoW ist ein Fan-Projekt und nicht mit Blizzard Entertainment verbunden.</span>
       <a href="neuigkeiten.html">Neuigkeiten</a>
     </div>
   </footer>
