@@ -231,7 +231,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
         <li><strong>Nächste Aktion</strong>: die wichtigste Taste, z. B. eine Maustaste oder <kbd>F</kbd>.</li>
         <li><strong>Überspringen</strong>: lässt die aktuelle Aktion aus.</li>
         <li><strong>Fenster ein/aus</strong>: öffnet das Hauptfenster.</li>
-        <li><strong>Warteschlange: Herstellen / Verzaubern</strong>: startet den nächsten Eintrag der Herstell-Warteschlange (siehe <a href="#beruf">Abschnitt 11</a>).</li>
+        <li><strong>Sofort verzaubern</strong>: wie der gleichnamige Knopf im Berufsfenster (siehe <a href="#beruf">Abschnitt 11</a>).</li>
       </ul></div></li>
     <li><div><strong>Berufsfenster einmal öffnen</strong> (z. B. Schneiderei). Erst dann kennt das Add-on deine Rezepte.</div></li>
     <li><div><strong>Zum Auktionshaus gehen.</strong> Beim ersten Besuch pro Spielsitzung läuft automatisch ein Komplettscan. Der liest das ganze AH in wenigen Sekunden.</div></li>
@@ -452,18 +452,8 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
   <p>Bist du am Auktionshaus, werden beim Anklicken eines Rezepts Produkt und Materialien sofort neu gescannt. Woanders siehst du die zuletzt bekannten Preise. Wie alt sie sind, steht in Klammern dahinter.</p>
   <p>Bei <strong>Verzauberungen</strong> gibt es nichts zu verkaufen. Dort steht stattdessen, was das Material für eine Verzauberung kostet und wie viel davon du noch kaufen musst.</p>
 
-  <h3>Herstell-Warteschlange</h3>
-  <p>Unten am Berufsfenster hängt die Lasche <span class="ui">TS Warteschlange</span>. Darin planst du mehrere Rezepte hintereinander, z. B. erst 50 Magiestoffballen, dann 10 Rote Magiestofftaschen.</p>
-  <ul>
-    <li><strong>Hinzufügen</strong>: Rezept auswählen, Anzahl eintragen, <span class="ui">+ Ausgewähltes Rezept</span>. Oder <span class="ui">Aus Einkaufsliste</span>: übernimmt alles, was dort auf „Selbst herstellen“ steht, Zwischenprodukte zuerst.</li>
-    <li><strong>Rechnet voraus</strong>: Was ein Eintrag weiter oben herstellt, zählt schon als Material für die darunter. Grün heißt, das Material reicht. Orange (z. B. „6/10“) heißt, es reicht nur für einen Teil. Maus drüber zeigt, was fehlt, und die Materialkosten.</li>
-    <li><strong>Herstellen</strong>: Der große Knopf (oder deine Taste) stellt die ganze Menge des obersten Eintrags her. Danach kommt ein Ton, und der nächste ist dran.</li>
-    <li><strong>Reihenfolge</strong>: Mit <span class="ui">^</span> und <span class="ui">v</span> umsortieren. Der Knopf nimmt immer den obersten Eintrag, und jede fertige Herstellung wird beim passenden Eintrag abgezogen, egal wo er steht.</li>
-  </ul>
-  <div class="box warn"><strong>Ein Klick pro Rezept</strong><p>Wenn ein Rezept fertig ist, startet das nächste nicht von selbst. Blizzard verlangt für jedes neue Herstellen einen Klick oder Tastendruck. Am bequemsten mit der Taste aus <a href="#start">Abschnitt 3</a>.</p></div>
-
   <h3>Sofort verzaubern</h3>
-  <p>Bei Verzauberkunst gibt es statt der Warteschlange den Knopf <span class="ui">Sofort verzaubern</span> links neben „Verzaubern“. Rechts wie gewohnt das Ziel wählen, dann klicken.</p>
+  <p>Bei Verzauberkunst gibt es den Knopf <span class="ui">Sofort verzaubern</span> links neben „Verzaubern“. Rechts wie gewohnt das Ziel wählen, dann klicken.</p>
   <ul>
     <li>Ist auf dem Item schon eine Verzauberung, fragt das Spiel „Verzauberung ersetzen?“. Der Knopf wird dann gelb und heißt <span class="ui">Bestätigen</span>. Ein zweiter Klick an derselben Stelle bestätigt.</li>
     <li>Der Knopf bestätigt nur diese Frage (und „wird seelengebunden“), nie einen anderen Dialog.</li>
@@ -576,7 +566,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       <tr><td><code>/tsa gold</code></td><td>Gold unterwegs</td></tr>
       <tr><td><code>/tsa post</code></td><td>Post abholen</td></tr>
       <tr><td><code>/tsa config</code></td><td>Einstellungen</td></tr>
-      <tr><td><code>/tswow</code></td><td>TS-WoW-Einstellungen: Module und Cooldowns</td></tr>
+      <tr><td><code>/tswow</code></td><td>TS-WoW-Fenster mit den Knöpfen Module, Auktionator (öffnet das Auktionator-Fenster) und Cooldowns</td></tr>
       <tr><td><code>/tscd</code></td><td>Cooldown-Liste direkt öffnen</td></tr>
       <tr><td><code>/tswow lock</code></td><td>Cooldown-Leiste sperren oder entsperren</td></tr>
       <tr><td><code>/tsa debug</code></td><td>Technische Infos zum Scanner, falls etwas hängt</td></tr>
@@ -596,6 +586,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       <tr><td>Begleiter</td><td>kein Begleiter draußen ist. Klick öffnet ein Menü mit allen Beschwörungen, die du kennst (rot)</td><td>Hexer: Dämon (Wichtel, Leerwandler, Sukkubus …), Jäger: Tier rufen</td></tr>
       <tr><td>Tierlaune</td><td>dein Tier nicht mehr glücklich ist (gelb = zufrieden, rot = unglücklich). Klick: Tier füttern, dann Futter anklicken</td><td>Jäger</td></tr>
       <tr><td>Munition</td><td>Pfeile oder Kugeln knapp werden (Zahl im Symbol) oder fehlen</td><td>Jäger: Warnung unter 200 Stück</td></tr>
+      <tr><td>Vorrat</td><td>von einem Gegenstand weniger Stück in den Taschen sind als unter „Warnen“ (Zahl im Symbol)</td><td>Hexer: Seelensplitter unter 5 Stück, Klick wirkt Seelendieb aufs Ziel</td></tr>
       <tr><td>Waffe HH / NH</td><td>Haupt- bzw. Nebenhand keine Verzauberung hat (rot) oder sie bald ausläuft (gelb)</td><td>Zauberstein, Gifte, Öle, Wetzsteine</td></tr>
     </tbody>
   </table></div>
@@ -615,12 +606,16 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       <tr><td>Begl.</td><td>Nur prüfen, wenn ein Begleiter draußen ist (Seelenverbindung).</td></tr>
     </tbody>
   </table></div>
-  <p><strong>Vorlagen für Jäger:</strong> Begleiter (Tier rufen / wiederbeleben als Menü), Tierlaune, ein beliebiger Aspekt (Klick wirkt Aspekt des Falken), Aura des Volltreffers (nur wenn gelernt) und Munition. <strong>Für Hexer:</strong> Dämon als Auswahl-Menü, Dämonenrüstung, Seelenverbindung, Seelenstein-Auferstehung, Zauberstein, Gesundheitsstein. Für alle: Satt und Gut erholt.</p>
+  <p><strong>Vorlagen für Jäger:</strong> Begleiter (Tier rufen / wiederbeleben als Menü), Tierlaune, ein beliebiger Aspekt (Klick wirkt Aspekt des Falken), Aura des Volltreffers (nur wenn gelernt) und Munition. <strong>Für Hexer:</strong> Dämon als Auswahl-Menü, Dämonenrüstung, Seelenverbindung, Seelenstein-Auferstehung, Zauberstein, Gesundheitsstein, Seelensplitter-Vorrat. Für alle: Satt, Gut erholt und Lagervorteile.</p>
+  <div class="box tip"><strong>Nur, wenn du etwas dabeihast</strong><p>Steht in „Klick wirkt/benutzt“ etwas, erscheint das Symbol nur, wenn einer der Gegenstände in der Tasche liegt oder du den Zauber kennst. <strong>Satt</strong> und <strong>Gut erholt</strong> bleiben still, bis du dort dein Buff-Food bzw. deinen Schlafsack einträgst (mehrere mit <code>;</code>). Dann kommt die Erinnerung nur, wenn du es dabeihast, und ein Klick benutzt es.</p></div>
+  <div class="box tip"><strong>Lagerfeuer: „Lagervorteile“</strong><p>Für alle Klassen gibt es den Eintrag <strong>Lagervorteile</strong>. Er erscheint nur, wenn du mindestens ein Berufsteil fürs Lagerfeuer dabeihast, keins abklingt und dir der Buff fehlt oder bald ausläuft. Die Teile erkennt das Add-on selbst: am Tooltip, oder sobald du ein Teil einmal aufgestellt hast. Du kannst sie auch in „Klick wirkt/benutzt“ eintragen. Hast du mehrere Teile dabei, öffnet ein Klick ein Menü zur Auswahl. Liegt ein <strong>Einfaches Lagerfeuer</strong> in der Tasche, ist es der erste Knopf im Menü. Es wird nie von selbst aufgestellt: Steht schon ein Feuer, überspringst du es einfach. Klickst du es an, bleibt das Menü offen, und erst mit dem Berufsteil schließt es sich. Weil alle Buffs „Lagervorteile“ heißen, merkt sich das Add-on pro Teil, welcher Buff dazugehört. Eine Meldung im Chat sagt dir, wenn ein Teil erkannt ist.</p></div>
   <h3>Zwei Schritte mit einem Knopf</h3>
   <p>Beispiel Zauberstein (Art <span class="ui">Waffe HH</span>, Klick <code>Zauberstein;Zauberstein herstellen</code>, Warnen 2): Zwei Minuten vor Ablauf erscheint das Symbol. Der erste Klick stellt den Zauberstein her. Danach schaltet der Knopf von selbst um, und der zweite Klick legt den Stein direkt auf die Waffe. Genauso bei der Seelenstein-Auferstehung mit <code>Seelenstein;Seelenstein herstellen</code>: erst herstellen, dann direkt auf dich benutzen. Fährst du mit der Maus über ein Symbol, steht im Tooltip der nächste Schritt.</p>
+  <div class="box tip"><strong>Ruhegebiete</strong><p>In Gasthäusern und Hauptstädten (Zzz am Porträt) bleibt die Leiste standardmäßig leer, dort musst du dich nicht durchbuffen. Abschalten kannst du das mit <span class="ui">In Ruhegebieten ausblenden</span> unter <code>/tswow</code> → Cooldowns.</p></div>
   <div class="box warn"><strong>Blizzard-Regeln</strong><p>Jeder Schritt braucht deinen Klick. Im Kampf kann der Knopf nicht umschalten, das passiert erst danach. Fragt das Spiel beim Ersetzen einer Verzauberung nach, bestätigst du selbst.</p></div>
   <p><strong>Symbole:</strong> Das Add-on sucht das passende Symbol selbst. Passt eins nicht, ziehst du in <code>/tswow</code> einen Zauber oder Gegenstand auf das Symbol der Zeile. Rechtsklick stellt es zurück. Unter den Symbolen steht kein Text; den Namen zeigt der Tooltip.</p>
-  <div class="box tip"><strong>Module an- und ausschalten</strong><p>Im Reiter <span class="ui">Module</span> von <code>/tswow</code> kannst du Auktionator und Cooldowns einzeln abschalten. Das wirkt nach dem Neuladen (<code>/reload</code>).</p></div>
+  <div class="box tip"><strong>Modul Minimap</strong><p>Die Minimap-Knöpfe anderer Add-ons (DBM, Details …) wandern in ein Fenster am TS-Knopf. An der Minimap bleiben nur der TS-Knopf und Blizzards eigene Knöpfe. <strong>Linksklick</strong> auf TS öffnet das Fenster: oben Auktionator, Markt, Post, Cooldowns, Minimap und Module, darunter alle Add-on-Knöpfe. Die funktionieren dort wie gewohnt. Soll ein Knopf an der Minimap bleiben, nimm im Reiter <span class="ui">Minimap</span> von <code>/tswow</code> den Haken raus. Rechtsklick (Post), Shift-Klick (Markt) und Strg-Klick (Einstellungen) bleiben wie bisher.</p><p><strong>Designs:</strong> Im selben Reiter wählst du das Aussehen der Minimap: Klassisch, Eckig, Schlicht, Blizzards Rahmen in Blau, Grün oder Kupfer (Arkan, Teufelsfeuer, Glut) oder in deiner eigenen Farbe (Eigene Farbe, Eckig farbig, Schlicht farbig). Die Farbe stellst du über das Farbfeld ein. Dazu kommen ein Haken für pulsierendes Leuchten und ein Regler für die Größe der Minimap.</p></div>
+  <div class="box tip"><strong>Module an- und ausschalten</strong><p>Im Reiter <span class="ui">Module</span> von <code>/tswow</code> kannst du Auktionator, Cooldowns und Minimap einzeln abschalten. Das wirkt nach dem Neuladen (<code>/reload</code>).</p></div>
 </section>
 
 <section id="faq">
@@ -637,8 +632,6 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
   <p>Mit der Maus über die Zeile fahren. Dort steht, wie viel in Taschen, Bank, bei Twinks und in der Post gezählt wird. Twinks werden erst richtig gezählt, wenn du sie einmal eingeloggt hast.</p>
   <h3>Eine Fehlermeldung erscheint im Chat.</h3>
   <p>Die Meldung beginnt mit <code>TS-WoW</code>. Screenshot machen und an den weitergeben, von dem du das Add-on hast.</p>
-  <h3>Die Warteschlange macht nach einem Rezept nicht weiter.</h3>
-  <p>Das ist Absicht und eine Blizzard-Regel: Jedes neue Herstellen braucht einen Klick. Auf den Ton warten, dann den Knopf oder deine Taste drücken.</p>
   <h3>„Verzauberung ersetzen?“ kommt trotzdem.</h3>
   <p>Die Frage erscheint einen Moment nach dem Klick. Dann wird <span class="ui">Sofort verzaubern</span> zu <span class="ui">Bestätigen</span>, einfach noch einmal klicken.</p>
   <h3>Kann ich gebannt werden?</h3>
